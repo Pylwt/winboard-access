@@ -1,4 +1,4 @@
 {
- "payload": "{\"v\":2,\"issued\":1798188546873,\"minVersion\":\"2.22.3\",\"players\":[],\"demoPlayers\":[]}",
- "sig": "+OvTkcqgOhrYYTol51sRO8bNspn2P6xHuPVlmegpePzs3dKas5Wto+qDpQqXmsb4wpqon1nE2XyM0NlEPJrmDg=="
+ "payload": "{\"v\":2,\"issued\":1798214039819,\"minVersion\":\"2.23.0\",\"players\":[],\"demoPlayers\":[]}",
+ "sig": "8ivY3zaT3oMLKjAfSIFrMoXr0OarLeC7zTbjUo12Si9i4gUnXWlVznK5foOq2xryOjxAHQxh5FiTFpvipKlcAg=="
 }
